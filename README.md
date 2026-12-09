@@ -4,9 +4,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=39FF14&center=true&vCenter=true&width=640&lines=%24+sudo+automatizar+--tudo;%5Bok%5D+bypass+do+trabalho+bra%C3%A7al;%3E+se+fiz+2x+na+m%C3%A3o%2C+vira+script;%3E+IA+no+loop+%2F%2F+humano+no+comando" alt="typing" />
 
-![Gravataí/RS](https://img.shields.io/badge/📍_Gravataí/RS-0d1117?style=flat-square)
-![ADS](https://img.shields.io/badge/🎓_Análise_e_Desenvolvimento_de_Sistemas-0d1117?style=flat-square)
-![Flowtech](https://img.shields.io/badge/⚡_co--founder-Flowtech-39FF14?style=flat-square&labelColor=0d1117)
+![local](https://img.shields.io/badge/local-Gravata%C3%AD%20RS-39FF14?style=flat-square&labelColor=0d1117)
+![ADS](https://img.shields.io/badge/curso-An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas-39FF14?style=flat-square&labelColor=0d1117)
+![Flowtech](https://img.shields.io/badge/co--founder-Flowtech-39FF14?style=flat-square&labelColor=0d1117)
 ![views](https://komarev.com/ghpvc/?username=vallsbyte&color=39ff14&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
@@ -38,18 +38,17 @@ modo:        IA no loop — Claude como par de programação, eu no comando
 arthur@vallsbyte:~$ ls ~/projetos --sort=impacto
 ```
 
-| 🗂️ projeto | o que faz | stack |
+| projeto | o que faz | stack |
 |---|---|---|
-| 🚗 [**minha-frota**](https://github.com/vallsbyte/minha-frota) | gestão de frota de aluguel: carros, motoristas, pagamentos, manutenção e alertas push | `JS` `Firebase` `Firestore` `FCM` `Apps Script` |
-| 🤖 [**robo-cep**](https://github.com/vallsbyte/robo-cep) | lê perguntas de frete, consulta o prazo na Loggi e responde o cliente sozinho | `Node.js` `Playwright` |
-| 🎬 [**ml-clipes-bot**](https://github.com/vallsbyte/ml-clipes-bot) | sobe clipes de vídeo em massa nos anúncios do Mercado Livre por SKU | `Node.js` `Playwright` `Axios` |
-| 🩻 [**raio-x-ficha-tecnica**](https://github.com/vallsbyte/raio-x-ficha-tecnica) | audita a ficha técnica dos anúncios via API do ML e sugere correções com IA | `Python` `FastAPI` `Claude API` |
-| 🧰 [**ml-seller-toolkit**](https://github.com/vallsbyte/ml-seller-toolkit) | extensões Chrome + bots que tiram o trabalho braçal da Central de Vendedores | `Chrome Extensions` `JS` `Playwright` |
-| 💬 [**painel-magalu**](https://github.com/vallsbyte/painel-magalu) | painel local para responder perguntas do Magalu com respostas rápidas | `Node.js` `HTML` |
-| 📦 [**estoque-facil**](https://github.com/vallsbyte/estoque-facil) | controle de estoque mobile-first com papéis de dono e funcionário | `HTML` `CSS` `JS` |
-| 🏁 [**quadro-da-rua**](https://github.com/vallsbyte/quadro-da-rua) | quadro de tarefas ao vivo com relógio para coordenar equipe em gincana | `HTML` `JS` |
-| 🔧 [**domus-auto**](https://github.com/vallsbyte/domus-auto) | landing page de auto center a domicílio + identidade visual | `HTML` `CSS` |
-| ⚡ [**flowtech-site**](https://github.com/vallsbyte/flowtech-site) | site institucional da Flowtech | `HTML` `CSS` |
+| [**minha-frota**](https://github.com/vallsbyte/minha-frota) | gestão de frota de aluguel: carros, motoristas, pagamentos, manutenção e alertas push | `JS` `Firebase` `Firestore` `FCM` `Apps Script` |
+| [**robo-cep**](https://github.com/vallsbyte/robo-cep) | lê perguntas de frete, puxa o prazo da transportadora e responde o cliente sozinho | `Node.js` `Playwright` |
+| [**ml-clipes-bot**](https://github.com/vallsbyte/ml-clipes-bot) | sobe clipes de vídeo em massa nos anúncios do Mercado Livre por SKU | `Node.js` `Playwright` `Axios` |
+| [**raio-x-ficha-tecnica**](https://github.com/vallsbyte/raio-x-ficha-tecnica) | audita a ficha técnica dos anúncios via API do ML e sugere correções com IA | `Python` `FastAPI` `Claude API` |
+| [**ml-seller-toolkit**](https://github.com/vallsbyte/ml-seller-toolkit) | extensões Chrome + bots que tiram o trabalho braçal da Central de Vendedores | `Chrome Extensions` `JS` `Playwright` |
+| [**painel-magalu**](https://github.com/vallsbyte/painel-magalu) | painel local para responder perguntas do Magalu com respostas rápidas | `Node.js` `HTML` |
+| [**estoque-facil**](https://github.com/vallsbyte/estoque-facil) | controle de estoque mobile-first com papéis de dono e funcionário | `HTML` `CSS` `JS` |
+| [**domus-auto**](https://github.com/vallsbyte/domus-auto) | landing page de auto center a domicílio + identidade visual | `HTML` `CSS` |
+| [**flowtech-site**](https://github.com/vallsbyte/flowtech-site) | site institucional da Flowtech | `HTML` `CSS` |
 
 <img src="./assets/divider.svg" width="100%" />
 
@@ -122,6 +121,6 @@ arthur@vallsbyte:~$ tail -f /var/log/agora.log
  └──────────────────────────────────────────────────────────┘
 ```
 
-<sub>// os repositórios são vitrines: o código-fonte é privado porque roda em operação real. 🔒</sub>
+<sub>// os repositórios são vitrines: o código-fonte é privado porque roda em operação real.</sub>
 
 </div>
