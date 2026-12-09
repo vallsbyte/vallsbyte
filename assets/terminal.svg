@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="424" viewBox="0 0 860 424">
+<style>
+text{font:15px 'Fira Code',Consolas,'Courier New',monospace;white-space:pre}
+#l0{animation:l0 16s steps(1) infinite}
+#l0 .ty{animation:l0t 16s steps(6) infinite}
+@keyframes l0{0%,1.88%{opacity:0}1.89%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+@keyframes l0t{0%,1.88%{clip-path:inset(0 23.1% 0 0)}5.00%,100%{clip-path:inset(0 0 0 0)}}
+#l1{animation:l1 16s steps(1) infinite}
+@keyframes l1{0%,7.19%{opacity:0}7.20%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l2{animation:l2 16s steps(1) infinite}
+#l2 .ty{animation:l2t 16s steps(15) infinite}
+@keyframes l2{0%,10.31%{opacity:0}10.32%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+@keyframes l2t{0%,10.31%{clip-path:inset(0 42.9% 0 0)}15.94%,100%{clip-path:inset(0 0 0 0)}}
+#l3{animation:l3 16s steps(1) infinite}
+@keyframes l3{0%,18.13%{opacity:0}18.14%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l4{animation:l4 16s steps(1) infinite}
+@keyframes l4{0%,20.31%{opacity:0}20.32%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l5{animation:l5 16s steps(1) infinite}
+@keyframes l5{0%,22.50%{opacity:0}22.51%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l6{animation:l6 16s steps(1) infinite}
+@keyframes l6{0%,24.69%{opacity:0}24.70%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l7{animation:l7 16s steps(1) infinite}
+#l7 .ty{animation:l7t 16s steps(17) infinite}
+@keyframes l7{0%,26.88%{opacity:0}26.89%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+@keyframes l7t{0%,26.88%{clip-path:inset(0 45.9% 0 0)}33.25%,100%{clip-path:inset(0 0 0 0)}}
+#l8{animation:l8 16s steps(1) infinite}
+@keyframes l8{0%,35.44%{opacity:0}35.45%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l9{animation:l9 16s steps(1) infinite}
+@keyframes l9{0%,37.63%{opacity:0}37.64%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l10{animation:l10 16s steps(1) infinite}
+@keyframes l10{0%,39.81%{opacity:0}39.82%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l11{animation:l11 16s steps(1) infinite}
+@keyframes l11{0%,42.00%{opacity:0}42.01%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+#l12{animation:l12 16s steps(1) infinite}
+@keyframes l12{0%,44.19%{opacity:0}44.20%,92.50%{opacity:1}96.25%,100%{opacity:0}}
+
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.glow{filter:drop-shadow(0 0 6px #39ff1455)}
+</style>
+<rect x="1" y="1" width="858" height="422" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 13a12 12 0 0 1 12-12h834a12 12 0 0 1 12 12v23H1z" fill="#161b22"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="44" cy="19" r="6" fill="#ffbd2e"/><circle cx="64" cy="19" r="6" fill="#27c93f"/>
+<text x="430" y="24" text-anchor="middle" fill="#8b949e" style="font-size:13px">arthur@vallsbyte: ~ — bash</text>
+<g class="glow"><g id="l0"><text class="ty" x="24" y="62"><tspan fill="#39ff14">arthur@vallsbyte</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text></g><text id="l1" x="24" y="86"><tspan fill="#c9d1d9">  arthur valls  //  vallsbyte  //  gravataí-rs</tspan></text><g id="l2"><text class="ty" x="24" y="110"><tspan fill="#39ff14">arthur@vallsbyte</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#e6edf3">cat /etc/skills</tspan></text></g><text id="l3" x="24" y="134"><tspan fill="#8b949e">  Node.js · Playwright </tspan><tspan fill="#39ff14">[#########-]</tspan><tspan fill="#8b949e"> 90%</tspan></text><text id="l4" x="24" y="158"><tspan fill="#8b949e">  Python · FastAPI     </tspan><tspan fill="#39ff14">[#######---]</tspan><tspan fill="#8b949e"> 70%</tspan></text><text id="l5" x="24" y="182"><tspan fill="#8b949e">  Firebase · Firestore </tspan><tspan fill="#39ff14">[########--]</tspan><tspan fill="#8b949e"> 80%</tspan></text><text id="l6" x="24" y="206"><tspan fill="#8b949e">  Claude API · agentes </tspan><tspan fill="#39ff14">[########--]</tspan><tspan fill="#8b949e"> 80%</tspan></text><g id="l7"><text class="ty" x="24" y="230"><tspan fill="#39ff14">arthur@vallsbyte</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#e6edf3">./deploy.sh --all</tspan></text></g><text id="l8" x="24" y="254"><tspan fill="#39ff14">  [ ok ] </tspan><tspan fill="#c9d1d9">minha-frota ............ ONLINE</tspan></text><text id="l9" x="24" y="278"><tspan fill="#39ff14">  [ ok ] </tspan><tspan fill="#c9d1d9">robo-cep ............... RUNNING 24/7</tspan></text><text id="l10" x="24" y="302"><tspan fill="#39ff14">  [ ok ] </tspan><tspan fill="#c9d1d9">ml-clipes-bot .......... RUNNING</tspan></text><text id="l11" x="24" y="326"><tspan fill="#39ff14">  [ ok ] </tspan><tspan fill="#c9d1d9">raio-x-ficha-tecnica ... AI READY</tspan></text><text id="l12" x="24" y="350"><tspan fill="#ff2bd6">  access granted. bem-vindo ao meu github.</tspan></text></g>
+<text x="24" y="374"><tspan fill="#39ff14">arthur@vallsbyte</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan class="cur" fill="#39ff14">█</tspan></text>
+</svg>

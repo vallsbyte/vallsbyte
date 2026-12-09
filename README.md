@@ -1,15 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=640&lines=%24+whoami;arthur+valls+%2F%2F+vallsbyte;bots+%C2%B7+automa%C3%A7%C3%B5es+%C2%B7+SaaS;%24+sudo+automatizar+--tudo" alt="typing" />
+<img src="./assets/matrix-header.svg" width="100%" alt="VALLSBYTE — matrix" />
 
-```
-██╗   ██╗ █████╗ ██╗     ██╗     ███████╗██████╗ ██╗   ██╗████████╗███████╗
-██║   ██║██╔══██╗██║     ██║     ██╔════╝██╔══██╗╚██╗ ██╔╝╚══██╔══╝██╔════╝
-██║   ██║███████║██║     ██║     ███████╗██████╔╝ ╚████╔╝    ██║   █████╗
-╚██╗ ██╔╝██╔══██║██║     ██║     ╚════██║██╔══██╗  ╚██╔╝     ██║   ██╔══╝
- ╚████╔╝ ██║  ██║███████╗███████╗███████║██████╔╝   ██║      ██║   ███████╗
-  ╚═══╝  ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═════╝    ╚═╝      ╚═╝   ╚══════╝
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=39FF14&center=true&vCenter=true&width=640&lines=%24+sudo+automatizar+--tudo;%5Bok%5D+bypass+do+trabalho+bra%C3%A7al;%3E+se+fiz+2x+na+m%C3%A3o%2C+vira+script;%3E+IA+no+loop+%2F%2F+humano+no+comando" alt="typing" />
 
 ![Gravataí/RS](https://img.shields.io/badge/📍_Gravataí/RS-0d1117?style=flat-square)
 ![ADS](https://img.shields.io/badge/🎓_Análise_e_Desenvolvimento_de_Sistemas-0d1117?style=flat-square)
@@ -35,6 +28,12 @@ missão:      "se eu fiz duas vezes na mão, na terceira vira script"
 modo:        IA no loop — Claude como par de programação, eu no comando
 ```
 
+<div align="center">
+<img src="./assets/terminal.svg" width="90%" alt="terminal animado" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
 ```bash
 arthur@vallsbyte:~$ ls ~/projetos --sort=impacto
 ```
@@ -51,6 +50,8 @@ arthur@vallsbyte:~$ ls ~/projetos --sort=impacto
 | 🏁 [**quadro-da-rua**](https://github.com/vallsbyte/quadro-da-rua) | quadro de tarefas ao vivo com relógio para coordenar equipe em gincana | `HTML` `JS` |
 | 🔧 [**domus-auto**](https://github.com/vallsbyte/domus-auto) | landing page de auto center a domicílio + identidade visual | `HTML` `CSS` |
 | ⚡ [**flowtech-site**](https://github.com/vallsbyte/flowtech-site) | site institucional da Flowtech | `HTML` `CSS` |
+
+<img src="./assets/divider.svg" width="100%" />
 
 ```bash
 arthur@vallsbyte:~$ stack --list
@@ -85,6 +86,20 @@ arthur@vallsbyte:~$ ./stats.sh
 <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=vallsbyte&bg_color=0d1117&color=39ff14&line=39ff14&point=ffffff&area=true&hide_border=true" />
 
 </div>
+
+```bash
+arthur@vallsbyte:~$ ./snake --eat contributions
+```
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vallsbyte/vallsbyte/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vallsbyte/vallsbyte/output/github-snake.svg" />
+  <img alt="snake comendo contribuições" src="https://raw.githubusercontent.com/vallsbyte/vallsbyte/output/github-snake-dark.svg" />
+</picture>
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
 
 ```bash
 arthur@vallsbyte:~$ tail -f /var/log/agora.log
